@@ -1,0 +1,46 @@
+name: Import CC0 samples
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and audit
+        run: |
+          set -eu
+          mkdir -p instruments audit
+          curl -fL --retry 3 'https://github.com/freepats/electric-guitar-FSBS-clean/releases/download/2026-08-07/EGuitarFSBS-clean-bridge-small-SFZ%2BFLAC-20260807.7z' -o /tmp/guitar.7z
+          curl -fL --retry 3 'https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ%2BFLAC-20190930.7z' -o /tmp/bass.7z
+          sha256sum /tmp/guitar.7z /tmp/bass.7z > audit/archives.sha256
+          for i in guitar bass; do
+            7z l /tmp/$i.7z > audit/$i-list.txt
+            7z x -y -oinstruments/$i /tmp/$i.7z
+          done
+          python - <<'PY'
+          import pathlib, hashlib, json
+          root=pathlib.Path('instruments')
+          files=[]
+          for p in sorted(root.rglob('*')):
+              assert not p.is_symlink(), p
+              if not p.is_file(): continue
+              assert p.suffix.lower() in {'.flac','.sfz','.txt','.md','.pdf','.wav','.html','.htm','.png','.jpg','.jpeg','.ogg',''}, p
+              files.append(dict(path=str(p),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
+          for name in ('guitar','bass'):
+              assert any(x['path'].startswith('instruments/'+name+'/') and x['path'].lower().endswith('.flac') for x in files)
+          total=sum(x['bytes'] for x in files)
+          assert total<=10*1024*1024,total
+          pathlib.Path('manifest.json').write_text(json.dumps(dict(bytes=total,files=files),indent=2))
+          print('Imported bytes:',total,'files:',len(files))
+          PY
+      - name: Commit verified assets
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add instruments audit manifest.json
+          git diff --cached --quiet || git commit -m 'Import audited CC0 guitar and bass recordings'
+          git push
