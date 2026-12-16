@@ -1,0 +1,43 @@
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 3096261 bytes (3024 KiB)
+
+Listing archive: /tmp/guitar.7z
+
+--
+Path = /tmp/guitar.7z
+Type = 7z
+Physical Size = 3096261
+Headers Size = 485
+Method = Deflate
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+                    D....            0            0  EGuitarFSBS-clean bridge small SFZ+FLAC-20260807
+                    D....            0            0  EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples
+                    D....            0            0  EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge
+                    D....            0            0  EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small
+                    ....A         1782      3095776  EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/EGuitarFSBS-clean bridge small 20260807.sfz
+                    ....A         7048               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/LICENSE.txt
+                    ....A          597               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/README.txt
+                    ....A       104123               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/picture.jpg
+                    ....A       374814               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/A2_s2_01.flac
+                    ....A       219449               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/B3_s5_01.flac
+                    ....A       155905               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/B4_s6_01.flac
+                    ....A        81364               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/C#6_s6_01.flac
+                    ....A       470058               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/C2_s1_01.flac
+                    ....A       312770               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/C3_s2_02.flac
+                    ....A       101348               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/D5_s6_01.flac
+                    ....A       197228               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/E3_s3_01.flac
+                    ....A       194029               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/E4_s6_01.flac
+                    ....A       487904               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/F2_s1_01.flac
+                    ....A       131177               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/G#5_s6_03.flac
+                    ....A       249233               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/G3_s4_01.flac
+                    ....A       166546               EGuitarFSBS-clean bridge small SFZ+FLAC-20260807/samples/bridge/small/G4_s6_01.flac
+------------------- ----- ------------ ------------  ------------------------
+                               3255375      3095776  17 files, 4 folders

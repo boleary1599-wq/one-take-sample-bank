@@ -1,0 +1,41 @@
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 2819607 bytes (2754 KiB)
+
+Listing archive: /tmp/bass.7z
+
+--
+Path = /tmp/bass.7z
+Type = 7z
+Physical Size = 2819607
+Headers Size = 409
+Method = Deflate
+Solid = +
+Blocks = 1
+
+   Date      Time    Attr         Size   Compressed  Name
+------------------- ----- ------------ ------------  ------------------------
+                    D....            0            0  PickedBassYR SFZ+FLAC-20190930
+                    D....            0            0  PickedBassYR SFZ+FLAC-20190930/samples
+                    D....            0            0  PickedBassYR SFZ+FLAC-20190930/samples/pick
+                    ....A         7048      2819198  PickedBassYR SFZ+FLAC-20190930/LICENSE.txt
+                    ....A          827               PickedBassYR SFZ+FLAC-20190930/PickedBassYR 20190930.sfz
+                    ....A          571               PickedBassYR SFZ+FLAC-20190930/README.txt
+                    ....A       224803               PickedBassYR SFZ+FLAC-20190930/samples/pick/A#.flac
+                    ....A       270047               PickedBassYR SFZ+FLAC-20190930/samples/pick/A.flac
+                    ....A       207027               PickedBassYR SFZ+FLAC-20190930/samples/pick/B.flac
+                    ....A       195625               PickedBassYR SFZ+FLAC-20190930/samples/pick/C#.flac
+                    ....A       195990               PickedBassYR SFZ+FLAC-20190930/samples/pick/C.flac
+                    ....A       167989               PickedBassYR SFZ+FLAC-20190930/samples/pick/D#.flac
+                    ....A       184792               PickedBassYR SFZ+FLAC-20190930/samples/pick/D.flac
+                    ....A       334354               PickedBassYR SFZ+FLAC-20190930/samples/pick/E.flac
+                    ....A       134436               PickedBassYR SFZ+FLAC-20190930/samples/pick/E2.flac
+                    ....A       276452               PickedBassYR SFZ+FLAC-20190930/samples/pick/F#.flac
+                    ....A       278721               PickedBassYR SFZ+FLAC-20190930/samples/pick/F.flac
+                    ....A       223344               PickedBassYR SFZ+FLAC-20190930/samples/pick/G#.flac
+                    ....A       228251               PickedBassYR SFZ+FLAC-20190930/samples/pick/G.flac
+------------------- ----- ------------ ------------  ------------------------
+                               2930277      2819198  16 files, 3 folders
